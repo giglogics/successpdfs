@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300;1,9..40,400&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-stone-50 text-stone-900 font-sans antialiased;
+    font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1;
+  }
+
+  h1, h2, h3 {
+    @apply font-serif;
+    line-height: 1.12;
+    letter-spacing: -0.015em;
+  }
+
+  h4, h5, h6 {
+    @apply font-sans font-semibold;
+    letter-spacing: -0.01em;
+  }
+
+  p {
+    line-height: 1.75;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-teal-800 text-white font-medium rounded-full transition-all duration-200 hover:bg-teal-900 active:scale-[0.98] shadow-sm hover:shadow-md focus:outline-none focus:ring-2 focus:ring-teal-700 focus:ring-offset-2 text-sm tracking-wide;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-white text-stone-800 font-medium rounded-full border border-stone-200 transition-all duration-200 hover:bg-stone-50 hover:border-stone-300 active:scale-[0.98] shadow-xs focus:outline-none focus:ring-2 focus:ring-stone-400 focus:ring-offset-2 text-sm tracking-wide;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 text-stone-600 font-medium rounded-full transition-all duration-200 hover:bg-stone-100 active:scale-[0.98] focus:outline-none text-sm;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl border border-stone-100 overflow-hidden transition-all duration-300 hover:border-stone-200 hover:shadow-card-hover hover:-translate-y-0.5;
+  }
+
+  .section-heading {
+    @apply text-3xl md:text-4xl font-serif text-stone-900;
+  }
+
+  .section-subheading {
+    @apply text-base text-stone-500 font-sans font-normal leading-relaxed;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium tracking-wide;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-white border border-stone-200 rounded-xl text-stone-900 placeholder-stone-400 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-transparent transition-all duration-200 text-sm;
+  }
+
+  .prose-content h2 {
+    @apply text-2xl font-serif text-stone-900 mt-10 mb-4;
+  }
+
+  .prose-content h3 {
+    @apply text-xl font-serif text-stone-800 mt-7 mb-3;
+  }
+
+  .prose-content p {
+    @apply text-stone-600 mb-6 leading-relaxed;
+  }
+
+  .prose-content ul {
+    @apply list-disc pl-6 mb-6 space-y-2;
+  }
+
+  .prose-content li {
+    @apply text-stone-600 leading-relaxed;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #fafaf9; }
+::-webkit-scrollbar-thumb { background: #d6d3d1; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #a8a29e; }
+
+/* Cart drawer overlay */
+.cart-overlay {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+/* Admin panel utilities */
+.admin-label {
+  @apply block text-xs font-medium text-slate-400 mb-1.5;
+}
+
+.admin-input {
+  @apply w-full px-3.5 py-2.5 bg-slate-800 border border-slate-700 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-transparent transition-all text-sm;
+}
+
+.admin-input select,
+select.admin-input {
+  @apply bg-slate-800 text-white;
+}
+
+.bg-slate-950 ::-webkit-scrollbar-track { background: #020617; }
+.bg-slate-950 ::-webkit-scrollbar-thumb { background: #334155; }
+.bg-slate-950 ::-webkit-scrollbar-thumb:hover { background: #475569; }
